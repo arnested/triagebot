@@ -6,7 +6,7 @@ require (
 	github.com/andygrunwald/go-jira v1.17.0
 	github.com/containrrr/shoutrrr v0.8.0
 	github.com/joefitzgerald/forecast v1.5.1
-	github.com/rickar/cal/v2 v2.1.32
+	github.com/rickar/cal/v2 v2.1.34
 	golang.org/x/crypto/x509roots/fallback v0.0.0-20261027005312-1da6254a58cf
 )
 
