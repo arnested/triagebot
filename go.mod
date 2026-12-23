@@ -1,6 +1,6 @@
 module arnested.dk/go/triagebot
 
-go 1.27.5
+go 1.28rc1
 
 require (
 	github.com/andygrunwald/go-jira v1.17.0
