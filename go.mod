@@ -3,7 +3,7 @@ module arnested.dk/go/triagebot
 go 1.27.5
 
 require (
-	github.com/andygrunwald/go-jira v1.17.0
+	github.com/andygrunwald/go-jira v1.17.3
 	github.com/containrrr/shoutrrr v0.8.0
 	github.com/joefitzgerald/forecast v1.5.1
 	github.com/rickar/cal/v2 v2.1.38
